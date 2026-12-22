@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>NetSpeed Pro</h1>
+        <button id="startBtn">Start Test</button>
+        
+        <div id="results" class="hidden">
+            <div class="stat">
+                <span class="label">Download</span>
+                <span id="downloadSpeed" class="value">0</span> Mbps
+            </div>
+            <div class="stat">
+                <span class="label">Upload</span>
+                <span id="uploadSpeed" class="value">0</span> Mbps
+            </div>
+            <div class="stat">
+                <span class="label">Ping</span>
+                <span id="ping" class="value">0</span> ms
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
